@@ -3,32 +3,46 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy | Assas Tech ITS</title>
+<title>Privacy Policy | AssasTech ITS</title>
 <style>
-  body { margin: 0; font-family: "Segoe UI", Roboto, Arial, sans-serif; color: #1f2937; line-height: 1.7; background: #fff; }
-  .wrap { max-width: 860px; margin: 0 auto; padding: 24px 20px 48px; }
-  .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-bottom: 16px; margin-bottom: 16px; border-bottom: 1px solid #e5e7eb; }
-  .brand { font-weight: 700; color: #0D47A1; text-decoration: none; font-size: 18px; }
-  .switch { display: flex; gap: 6px; background: #eef2f8; padding: 4px; border-radius: 24px; }
-  .switch button { font: inherit; padding: 6px 18px; border: 0; border-radius: 20px; background: transparent; color: #0D47A1; font-weight: 600; cursor: pointer; }
-  .switch button[aria-pressed="true"] { background: #0D47A1; color: #fff; }
-  section[hidden] { display: none; }
-  h1 { color: #0D47A1; text-align: center; font-size: 28px; margin: 8px 0 4px; }
-  .date { text-align: center; color: #6b7280; margin-bottom: 24px; }
-  h2 { color: #0D47A1; font-size: 19px; margin: 28px 0 8px; }
-  p { margin: 8px 0; }
-  ul { margin: 6px 0; padding-inline-start: 22px; }
-  li { margin: 4px 0; }
-  a { color: #1E88E5; }
-  hr { border: 0; border-top: 1px solid #e5e7eb; margin: 48px 0; }
-  [dir="rtl"] { font-family: "Segoe UI", Tahoma, Arial, sans-serif; text-align: right; }
+:root{--brand:#0b5f9e;--brand-dark:#123b63;--bright:#168ac0;--ink:#24384b;--muted:#65798b;--line:#e2ebf3;--page:#f2f7fb}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);line-height:1.75;background:radial-gradient(circle at 12% 0%,rgba(22,138,192,.10),transparent 28rem),linear-gradient(180deg,#f7fbfe 0%,var(--page) 100%)}
+.wrap{width:min(100% - 32px,980px);margin:34px auto 56px;padding:0 0 34px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:16px 20px;margin-bottom:22px;background:rgba(255,255,255,.94);border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 26px rgba(24,66,101,.06)}
+.brand{display:inline-flex;align-items:center;gap:10px;color:var(--brand-dark);text-decoration:none;font-size:17px;font-weight:800}
+.brand:before{content:"AT";display:grid;place-items:center;width:36px;height:36px;border-radius:11px;color:#fff;font-size:12px;background:linear-gradient(135deg,var(--brand),var(--bright));box-shadow:0 5px 12px rgba(11,95,158,.2)}
+.switch{display:inline-flex;gap:4px;padding:4px;background:#edf4f9;border:1px solid #e2edf5;border-radius:30px}
+.switch button{font:inherit;font-size:13px;padding:8px 17px;border:0;border-radius:24px;background:transparent;color:var(--brand-dark);font-weight:700;cursor:pointer;transition:.2s}
+.switch button:hover{background:#dcebf6}
+.switch button[aria-pressed="true"]{background:var(--brand);color:#fff;box-shadow:0 3px 9px rgba(11,95,158,.2)}
+section[hidden]{display:none}
+#en,#ar{overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(22px,5vw,48px);box-shadow:0 14px 38px rgba(24,66,101,.07)}
+h1{color:var(--brand-dark);text-align:center;font-size:clamp(27px,4vw,38px);line-height:1.25;letter-spacing:-.5px;margin:8px 0}
+.date{text-align:center;color:var(--muted);margin:0 auto 30px;font-size:13px}
+#en>p:first-of-type,#ar>p:first-of-type{background:#f2f8fc;border:1px solid #e2eef6;border-inline-start:4px solid var(--bright);border-radius:12px;padding:18px 20px;color:#40586d;margin:0 0 28px}
+h2{display:flex;align-items:center;gap:10px;color:var(--brand);font-size:18px;line-height:1.45;margin:30px 0 10px;padding-bottom:9px;border-bottom:1px solid #eaf0f5}
+h2:before{content:"";flex:0 0 5px;height:22px;border-radius:5px;background:linear-gradient(180deg,var(--bright),var(--brand))}
+p{margin:8px 0 13px}
+ul{margin:8px 0 16px;padding-inline-start:24px}
+li{margin:7px 0;padding-inline-start:3px}
+li::marker{color:var(--bright)}
+strong{color:#183f62}
+a{color:#087db5;text-decoration:none;font-weight:600}
+a:hover{text-decoration:underline}
+hr{border:0;border-top:1px solid var(--line);margin:38px 0}
+[dir="rtl"]{font-family:"Segoe UI",Tahoma,Arial,sans-serif;text-align:right}
+[dir="rtl"] h1,[dir="rtl"] .date{text-align:center}
+@media(max-width:600px){.wrap{width:min(100% - 20px,980px);margin:12px auto 28px}.top{padding:12px 14px;border-radius:13px}.brand{font-size:15px}.switch button{padding:7px 13px;font-size:12px}#en,#ar{padding:22px 18px;border-radius:15px}h2{font-size:17px;margin-top:25px}p,li{font-size:14px}}
+@media print{body{background:#fff}.wrap{width:100%;margin:0}.top{box-shadow:none}#en,#ar{box-shadow:none;border:0}}
 </style>
 </head>
 <body>
 <div class="wrap">
 
 <div class="top">
-  <a class="brand" href="https://assastech.net">Assas Tech ITS</a>
+  <a class="brand" href="https://assastech.net">AssasTech ITS</a>
   <div class="switch">
     <button type="button" data-lang="en">English</button>
     <button type="button" data-lang="ar">العربية</button>
